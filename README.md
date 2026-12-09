@@ -604,3 +604,13 @@ This work was created as part of the No-More-Slops group activities at [Pseudo L
 <p align="center">
   <a href="https://github.com/gogoymh/decision-model-guided-function-calling"><img src="docs/assets/star.gif" alt="Find DM-Call useful? Give it a star so more developers can find it. A cursor clicks the Star button and the star turns yellow." width="640"></a>
 </p>
+
+---
+
+Made by [Goyo Drive](https://goyodrive.com/).
+
+<!-- yuniverse:start -->
+<p align="center">
+  <a href="https://github.com/gogoymh/yuniverse"><img src="https://raw.githubusercontent.com/gogoymh/yuniverse/main/assets/yuniverse-banner.svg" alt="Part of Yuniverse" width="100%"></a>
+</p>
+<!-- yuniverse:end -->
